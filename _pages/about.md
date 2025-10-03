@@ -1,8 +1,8 @@
 ---
-permalink: /about/
-title: "About"
+permalink: /
+title: "Hi! My name is Kevin."
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+I'm a Thesis M.S student at Oregon State University in the Dynamic Robotics and AI Lab, advised by Dr. Alan Fern. I currently work on developing robust learning-based controls for legged terrestrial robots.
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+Before all that, I completed my Honor's B.S in Computer Science here at OSU with an applied focus in AI. I completed my Honor's Thesis on autonomous docking of thruster-driven underwater vehicles, under the supervision of Dr. Geoffrey Hollinger. I've also interned at Woods Hole Oceanographic Institution through their Summer Student Fellowship program where I conducted research on learning-based controls for mobile underwater robots under the mentorship of Dr. Yogesh Girdhar. Before all of this I interned for a few summers at MiCROTEC where I helped revolutionize the lumber industry by training and deploying computer vision models to inspect lumber quality.
